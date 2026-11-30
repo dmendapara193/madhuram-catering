@@ -1,0 +1,126 @@
+
+<%@ Master Language="C#" AutoEventWireup="true"
+    CodeBehind="Admin.Master.cs"
+    Inherits="MadhuramCatering.Admin.AdminMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Madhuram Catering - Admin Panel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="../Styles/style.css?v=11" rel="stylesheet" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body>
+
+<form id="form1" runat="server" enctype="multipart/form-data">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+
+            <div class="admin-logo">
+                Madhuram <span>Admin</span>
+            </div>
+
+            <nav class="sidebar-menu">
+
+                <asp:HyperLink ID="lnkDashboard" runat="server"
+                    NavigateUrl="~/Admin/Dashboard.aspx"
+                    CssClass="sidebar-link">
+                    Dashboard
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="lnkBooking" runat="server"
+                    NavigateUrl="~/Admin/Booking.aspx"
+                    CssClass="sidebar-link">
+                    Booking
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="lnkPackages" runat="server"
+                    NavigateUrl="~/Admin/Packages.aspx"
+                    CssClass="sidebar-link">
+                    Packages
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="lnkMenuManagement" runat="server"
+                    NavigateUrl="~/Admin/MenuManagement.aspx"
+                    CssClass="sidebar-link">
+                    Menu Management
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="lnkCustomers" runat="server"
+                    NavigateUrl="~/Admin/Customers.aspx"
+                    CssClass="sidebar-link">
+                    Customers
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="lnkPayments" runat="server"
+                    NavigateUrl="~/Admin/Payments.aspx"
+                    CssClass="sidebar-link">
+                    Payments
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="lnkReports" runat="server"
+                    NavigateUrl="~/Admin/Reports.aspx"
+                    CssClass="sidebar-link">
+                    Reports
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="lnkSettings" runat="server"
+                    NavigateUrl="~/Admin/Settings.aspx"
+                    CssClass="sidebar-link">
+                    Settings
+                </asp:HyperLink>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <asp:HyperLink ID="lnkCustomerWebsite" runat="server"
+                    NavigateUrl="~/Customer/Home.aspx"
+                    CssClass="customer-link">
+                    View Customer Website
+                </asp:HyperLink>
+
+                <asp:LinkButton ID="btnLogout" runat="server"
+                    CssClass="logout-link"
+                    OnClick="btnLogout_Click">
+                    Logout
+                </asp:LinkButton>
+
+            </div>
+
+        </aside>
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+
+                <h3>Admin Panel</h3>
+
+                <asp:Label ID="lblAdminName" runat="server"
+                    CssClass="admin-user">
+                    Welcome, Admin
+                </asp:Label>
+
+            </header>
+
+            <section class="admin-content">
+
+                <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                </asp:ContentPlaceHolder>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</form>
+
+</body>
+</html>

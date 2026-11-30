@@ -1,0 +1,118 @@
+﻿
+<%@ Master Language="C#" AutoEventWireup="true"
+    CodeBehind="Site.Master.cs"
+    Inherits="MadhuramCatering.SiteMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1" />
+
+    <title>
+        <asp:ContentPlaceHolder ID="TitleContent"
+            runat="server">
+            Madhuram Catering
+        </asp:ContentPlaceHolder>
+    </title>
+
+    <link href="<%= ResolveUrl("~/Styles/style.css?v=10") %>"
+        rel="stylesheet" />
+
+    <asp:ContentPlaceHolder ID="HeadContent"
+        runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+
+        <header class="header">
+            <div class="header-container">
+
+                <a href="<%= ResolveUrl("~/Customer/Home.aspx") %>"
+    class="logo">
+    
+    <span>Madhuram Catering</span>
+</a>
+
+            
+
+                <nav class="nav">
+                    <a href="<%= ResolveUrl("~/Customer/Home.aspx") %>">
+                        Home
+                    </a>
+
+                    <a href="<%= ResolveUrl("~/Customer/Packages.aspx") %>">
+                        Packages
+                    </a>
+
+                    <a href="<%= ResolveUrl("~/Customer/CreateMenu.aspx") %>">
+                        Create Menu
+                    </a>
+                    <% if (Session["CustomerUserID"] != null) { %>
+                    <a href="<%= ResolveUrl("~/Customer/MyBookings.aspx") %>">My Bookings</a>
+                    <% } %>
+
+                </nav>
+
+            <div class="header-actions">
+        <% if (Session["CustomerUserID"] == null) { %>
+        <a href="<%= ResolveUrl("~/Customer/CustomerLogin.aspx") %>" class="login-btn">Login</a>
+        <% } else { %>
+        <a href="<%= ResolveUrl("~/Customer/CustomerLogout.aspx") %>" class="login-btn">Logout</a>
+        <% } %>
+
+                    <a href="<%= ResolveUrl("~/Customer/Packages.aspx") %>"
+                        class="book-btn">
+                        Book Now
+                    </a>
+                </div>
+
+            </div>
+        </header>
+
+        <main>
+            <asp:ContentPlaceHolder ID="MainContent"
+                runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+
+                <div>
+                    <h3>Madhuram Catering</h3>
+                    <p>
+                        Making every celebration memorable
+                        with delicious food.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <a href="<%= ResolveUrl("~/Customer/Home.aspx") %>">
+                        Home
+                    </a>
+                    <a href="<%= ResolveUrl("~/Customer/Packages.aspx") %>">
+                        Packages
+                    </a>
+                </div>
+
+                <div>
+                    <h4>Contact Us</h4>
+                    <p>Email: info@madhuram.com</p>
+                    <p>Phone: +91 00000 00000</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 Madhuram Catering. All rights reserved.
+            </div>
+        </footer>
+
+    </form>
+</body>
+</html>
