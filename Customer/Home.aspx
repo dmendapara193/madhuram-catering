@@ -13,6 +13,7 @@
     <section class="hero">
 
         <div class="hero-content">
+            <div class="hero-eyebrow">A WARM WELCOME TO MADHURAM</div>
             <h1>
                 Delicious Food.
                 <span>Perfect Events.</span>
@@ -45,25 +46,25 @@
     <section class="stats">
 
         <div class="stat-item">
-            <div class="stat-icon">🏆</div>
+            <div class="stat-icon" aria-hidden="true">✧</div>
             <h3>10+</h3>
             <p>Years Experience</p>
         </div>
 
         <div class="stat-item">
-            <div class="stat-icon">♨</div>
+            <div class="stat-icon" aria-hidden="true">♡</div>
             <h3>500+</h3>
             <p>Happy Customers</p>
         </div>          
 
         <div class="stat-item">
-            <div class="stat-icon">▦</div>
+            <div class="stat-icon" aria-hidden="true">◇</div>
             <h3>600+</h3>
             <p>Events Served</p>
         </div>
 
         <div class="stat-item">
-            <div class="stat-icon">☕</div>
+            <div class="stat-icon" aria-hidden="true">❋</div>
             <h3>50+</h3>
             <p>Food Varieties</p>
         </div>
@@ -81,7 +82,7 @@
         <div class="why-cards">
 
             <div class="why-card">
-                <div class="why-icon">♧</div>
+                <div class="why-icon" aria-hidden="true">✧</div>
                 <h3>Fresh & Quality Food</h3>
                 <p>
                     We use fresh ingredients to deliver
@@ -90,7 +91,7 @@
             </div>
 
             <div class="why-card">
-                <div class="why-icon">★</div>
+            <div class="why-icon" aria-hidden="true">◇</div>
                 <h3>Customizable Menu</h3>
                 <p>
                     Create your own menu with
@@ -99,7 +100,7 @@
             </div>
 
             <div class="why-card">
-                <div class="why-icon">♙</div>
+            <div class="why-icon" aria-hidden="true">♡</div>
                 <h3>Professional Service</h3>
                 <p>
                     Our experienced team ensures
@@ -108,7 +109,7 @@
             </div>
 
             <div class="why-card">
-                <div class="why-icon">♧</div>
+            <div class="why-icon" aria-hidden="true">⌁</div>
                 <h3>On-Time Delivery</h3>
                 <p>
                     We ensure your food and services
@@ -121,6 +122,12 @@
     </section>
 
     <section class="event-section">
+
+        <div class="event-heading">
+            <span>CELEBRATE WITH US</span>
+            <h2>We Cater For</h2>
+            <p>Thoughtful menus, made for moments worth sharing.</p>
+        </div>
 
         <div class="event-card">
 
@@ -147,7 +154,7 @@
             <div class="event-item">
                 <img src="../Images/c4.jpg"
                     alt="Corporate Event" />
-                <h3>Corporate</h3>
+                <h3>Corporate Events</h3>
                 <p>
                     Professional catering for
                     meetings and events.
@@ -156,12 +163,29 @@
 
             <div class="event-item">
                 <img src="../Images/c5.jpg"
-                    alt="Tour and Group" />
-                <h3>Tour / Group</h3>
+                    alt="Birthday Party" />
+                <h3>Birthday Parties</h3>
                 <p>
-                    Perfect food for your
-                    group travel plans.
+                    A delicious way to celebrate.
                 </p>
+            </div>
+
+            <div class="event-item">
+                <img src="../Images/c3.jpg" alt="Social Gathering" />
+                <h3>Social Gatherings</h3>
+                <p>Good food for good company.</p>
+            </div>
+
+            <div class="event-item">
+                <img src="../Images/c5.jpg" alt="Family Function" />
+                <h3>Family Functions</h3>
+                <p>Bring everyone together around the table.</p>
+            </div>
+
+            <div class="event-item">
+                <img src="../Images/c1.jpg" alt="Other Events" />
+                <h3>More Events</h3>
+                <p>Tell us what you are planning.</p>
             </div>
 
         </div>
